@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maple Haven Realty | Canada Real Estate</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <i class="fas fa-maple-leaf"></i>
+        <span>Maple Haven Realty</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#listings" class="nav__link">Listings</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <h1>Find Your Dream Home in Canada</h1>
+      <p>Discover the perfect property across Vancouver, Toronto, Montreal, and beyond.</p>
+      <form class="hero__search" id="searchForm">
+        <div class="search__group">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="City, neighbourhood, or address..." id="searchInput" />
+        </div>
+        <div class="search__group">
+          <i class="fas fa-dollar-sign"></i>
+          <select id="priceFilter">
+            <option value="">Any Price</option>
+            <option value="500000">Under $500k</option>
+            <option value="1000000">$500k - $1M</option>
+            <option value="2000000">$1M - $2M</option>
+            <option value="99999999">$2M+</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary">Search</button>
+      </form>
+      <div class="hero__stats">
+        <div class="stat"><span class="stat__num" data-count="500">0</span><span class="stat__label">Properties Sold</span></div>
+        <div class="stat"><span class="stat__num" data-count="200">0</span><span class="stat__label">Happy Clients</span></div>
+        <div class="stat"><span class="stat__num" data-count="15">0</span><span class="stat__label">Years Experience</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="listings section" id="listings">
+    <div class="container">
+      <div class="section__header">
+        <h2>Featured Properties</h2>
+        <p>Handpicked homes available across Canada</p>
+      </div>
+      <div class="listings__grid" id="listingsGrid"></div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container about__inner">
+      <div class="about__image">
+        <div class="about__image-placeholder">
+          <i class="fas fa-user-tie"></i>
+        </div>
+      </div>
+      <div class="about__content">
+        <h2>Meet Sarah Mitchell</h2>
+        <p class="about__tagline">Your Trusted Real Estate Partner Across Canada</p>
+        <p>With over 15 years of experience in the Canadian real estate market, Sarah has helped hundreds of families find their perfect homes. Her deep understanding of local markets — from the vibrant streets of Toronto to the serene landscapes of British Columbia — ensures you get the best advice every step of the way.</p>
+        <div class="about__credentials">
+          <div><i class="fas fa-check-circle"></i> Accredited Buyer's Representative</div>
+          <div><i class="fas fa-check-circle"></i> Certified Residential Specialist</div>
+          <div><i class="fas fa-check-circle"></i> Top 5% Realtor Canada 2024</div>
+        </div>
+        <a href="#contact" class="btn btn--primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header">
+        <h2>Our Services</h2>
+        <p>Comprehensive real estate solutions tailored to you</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <i class="fas fa-home"></i>
+          <h3>Buy a Home</h3>
+          <p>Expert guidance to find and purchase your ideal property at the right price.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-tag"></i>
+          <h3>Sell a Home</h3>
+          <p>Strategic marketing and negotiation to get you the best value for your property.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-building"></i>
+          <h3>Investment Properties</h3>
+          <p>Identify high-return opportunities in Canada's growing real estate market.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-clipboard-check"></i>
+          <h3>Property Management</h3>
+          <p>Full-service management for rental properties across major Canadian cities.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-map-marked-alt"></i>
+          <h3>Relocation Services</h3>
+          <p>Seamless moving support for families and professionals relocating within Canada.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-file-signature"></i>
+          <h3>Mortgage Assistance</h3>
+          <p>Connect with trusted lenders to secure the best mortgage rates in Canada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section__header">
+        <h2>What Our Clients Say</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Sarah made buying our first home in Vancouver stress-free. Her knowledge of the market was incredible."</p>
+          <span class="testimonial__author">— The Chen Family, Vancouver</span>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"We sold our Toronto condo in just 5 days at above asking price. Sarah's marketing strategy was brilliant."</p>
+          <span class="testimonial__author">— Mark & Lisa, Toronto</span>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Relocating from the UK to Calgary was daunting, but Sarah handled everything seamlessly. Highly recommend."</p>
+          <span class="testimonial__author">— James T., Calgary</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <h2>Get In Touch</h2>
+        <p>Ready to find your dream home? Let's talk.</p>
+      </div>
+      <div class="contact__inner">
+        <form class="contact__form" id="contactForm">
+          <div class="form__row">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <div class="form__row">
+            <input type="tel" placeholder="Phone Number" />
+            <select>
+              <option value="">I'm looking to...</option>
+              <option>Buy a property</option>
+              <option>Sell a property</option>
+              <option>Invest</option>
+              <option>Relocate</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <textarea placeholder="Tell me more about what you're looking for..." rows="5"></textarea>
+          <button type="submit" class="btn btn--primary btn--block">Send Message</button>
+        </form>
+        <div class="contact__info">
+          <div class="contact__item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Office</h4>
+              <p>200 Bay Street, Suite 1200<br />Toronto, ON M5J 2J2</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+1 (416) 555-0192</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>sarah@maplehavenrealty.ca</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <i class="fas fa-maple-leaf"></i>
+        <span>Maple Haven Realty</span>
+        <p>Your trusted partner in Canadian real estate.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#listings">Listings</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Popular Cities</h4>
+        <ul>
+          <li><a href="#">Toronto</a></li>
+          <li><a href="#">Vancouver</a></li>
+          <li><a href="#">Montreal</a></li>
+          <li><a href="#">Calgary</a></li>
+          <li><a href="#">Ottawa</a></li>
+        </ul>
+      </div>
+      <div class="footer__social">
+        <h4>Follow Us</h4>
+        <div class="social__icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Maple Haven Realty. All rights reserved. | MLS&reg; Registered Trademark</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
